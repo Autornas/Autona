@@ -1,0 +1,35 @@
+{
+  "order:order-1775035202968-zq1kftk2n": {
+    "id": "order-1775035202968-zq1kftk2n",
+    "userId": "22e83b34-b910-41ab-bbb3-4d0102e74860",
+    "userEmail": "arnas.ap.petraitis@gmail.com",
+    "items": [
+      {
+        "productId": "4856fc48-cd47-46a8-9336-07abc9a559ea",
+        "name": "Stabdziu diskai",
+        "brand": "BMW",
+        "price": 15.99,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 15.99,
+    "shippingInfo": {
+      "name": "Arnas Petraitis",
+      "email": "arnas.ap.petraitis@gmail.com",
+      "phone": "+37064027155",
+      "address": "Levens 4",
+      "city": "Kaunas",
+      "postalCode": "39211",
+      "deliveryMethod": "omniva"
+    },
+    "notes": "gasdg",
+    "status": "paid",
+    "createdAt": "2026-04-01T09:20:02.969Z",
+    "paymentIntentId": "simulated_payment",
+    "paymentStatus": "succeeded",
+    "updatedAt": "2026-04-01T09:20:05.226Z"
+  },
+  "user:22e83b34-b910-41ab-bbb3-4d0102e74860:orders": [
+    "order-1775035202968-zq1kftk2n"
+  ]
+}
